@@ -1,0 +1,51 @@
+body {
+  background-color: rgb(209, 209, 209);
+
+  border-image: 6px solid red;
+  margin: 0;
+  padding: 0;
+}
+
+.product-card {
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-right: 20px;
+  margin: 80px;
+  border: 6px solid rgb(255, 182, 194);
+  width: 300px;
+  border-radius: 14px;
+}
+
+img {
+  border-radius: 12px;
+  height: 200px;
+}
+
+/* .parent{
+    border: 6px solid red;
+} */
+/* 
+.child{
+    background-color: aqua;
+} */
+
+.product-title {
+  font-size: 20px;
+}
+
+.product-description {
+  border: hidden;
+  height: 115px;
+  overflow: scroll;
+}
+
+/* .parent{
+    border: hidden;6px solid chocolate */
+/* }
+
+.child-parent{
+    border: 2px solid red;
+    margin: px;
+    padding: 0px;
+    overflow: scroll;
+}  */
